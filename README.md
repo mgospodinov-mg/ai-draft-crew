@@ -38,6 +38,7 @@ From the project directory, run the commands below and paste your API key when p
 
 ```bash
 export OPENAI_API_KEY=<put the key here>
+source .venv/bin/activate
 python main.py
 ```
 
