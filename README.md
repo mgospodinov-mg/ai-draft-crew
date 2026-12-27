@@ -24,8 +24,8 @@ flowchart LR
 ## Installation on Linux
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USER/draft-crew.git
-cd draft-crew
+git clone https://github.com/mgospodinov-mg/ai-draft-crew.git
+cd ai-draft-crew
 
 /usr/bin/python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
